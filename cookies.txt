@@ -1,0 +1,160 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.tiktok.com	TRUE	/	TRUE	1794589606	from_way	paid
+.tiktok.com	TRUE	/	TRUE	1818349606	tta_attr_id_mirror	0.1786813604.7674305993443459090
+.tiktok.com	TRUE	/	TRUE	1791997608	passport_csrf_token	7064e78128e9e622a26b42e49b526943
+.tiktok.com	TRUE	/	FALSE	1791997608	passport_csrf_token_default	7064e78128e9e622a26b42e49b526943
+.tiktok.com	TRUE	/	TRUE	1794589610	_rdt_uuid	1786813610096.97068a5c-1f02-4efe-88da-e68adeb8bb78
+.tiktok.com	TRUE	/	FALSE	1794589610	_gcl_au	1.1.1722527662.1786813610
+.tiktok.com	TRUE	/	FALSE	1821520572	_ga	GA1.1.2025397622.1786813610
+.tiktok.com	TRUE	/	TRUE	1790330456	FPID	FPID2.2.MbwgvIQmL%2Bn0WGAnuhAIQiJsdFbOKFzJlEQSoP2XVgw%3D.1786813610
+.tiktok.com	TRUE	/	TRUE	1794589611	FPAU	1.1.1722527662.1786813610
+.tiktok.com	TRUE	/	FALSE	1820656573	_tt_enable_cookie	1
+.tiktok.com	TRUE	/	TRUE	1794589907	_gtmeec	e30%3D
+.tiktok.com	TRUE	/	TRUE	1794736573	_fbp	fb.1.1786813609462.1678517689
+.www.tiktok.com	TRUE	/	TRUE	1813138730	tiktok_webapp_theme_source	auto
+.www.tiktok.com	TRUE	/	TRUE	1813138730	tiktok_webapp_theme	dark
+.tiktok.com	TRUE	/	FALSE	1818754748	store-idc	alisg
+.tiktok.com	TRUE	/	FALSE	1818754748	tt-target-idc	alisg
+www.tiktok.com	FALSE	/	FALSE	1794994648	last_login_method	google
+.tiktok.com	TRUE	/	FALSE	1789405819	sso_auth_status_ads	565742a4fa5e590f3d0d79d1504bfbe2
+.tiktok.com	TRUE	/	TRUE	1789405819	sso_auth_status_ss_ads	565742a4fa5e590f3d0d79d1504bfbe2
+.tiktok.com	TRUE	/	TRUE	1794589820	_rdt_em	:4523810fa4a567d97b47ea0a8e4954ddb78f92b1b4ccbefe02610cbf1a0140d6,f762494db460e5920d3cb8b5f9875c6cf735b63d08daeb35a5f9332481b3600a
+.tiktok.com	TRUE	/	FALSE	1821373906	_ga_R5EYE54KWQ	GS2.1.s1786813610$o1$g1$t1786813906$j44$l0$h544672022
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_C97F413C77U6S6FS3KBG	1786813610868::uBT65RqjRhOeng1cYqbS.1.1786813906396.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_C97F65JC77UB71TGK1OG	1786813610870::nyfFsKIoRDwSTJnn7Xmi.1.1786813906410.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_C97F83JC77UC6ALACM60	1786813610871::viPxBG5iFKexwK1l8kZZ.1.1786813906417.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_C97F9QBC77U37LFVJTOG	1786813610871::e9w6SXymjRGRwzomU3Oa.1.1786813906423.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_CBUS2N3C77UB6N0891N0	1786813610871::q0pfvwzZi8K2MoNdfkVV.1.1786813906432.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_CDICPPBC77UFUTJBVLI0	1786813610872::6-7oGKCKbC0tr-SRhMVG.1.1786813906438.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_CGCP5PJC77U5LCHF3VG0	1786813610872::q-bafP5jkDmT7flVGNCz.1.1786813906443.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_D0NEQ93C77UEFAFS947G	1786813610873::K86vabcqb11WSsp0KPKN.1.1786813906450.1
+.tiktok.com	TRUE	/	FALSE	1820509906	ttcsid_CS7J93RC77U6TI82IEB0	1786813610873::UGGJmqvrqBFhFLcg6KDA.1.1786813906457.1
+.tiktok.com	TRUE	/	FALSE	1792145119	tt_ticket_guard_client_web_domain	2
+.tiktok.com	TRUE	/	FALSE	1794590102	_gcl_aw	GCL.1786814102.Cj0KCQjwnIDUBhDrARIsAJDGwStT4eo2ntB2bvFAO3MjoHRus_QkV5Wj6SeIfWDK0YHSMtPFMFIby60aAqPgEALw_wcB
+.tiktok.com	TRUE	/	FALSE	1794590101	_gcl_gs	2.1.k1$i1786814097$u74975810
+.tiktok.com	TRUE	/	TRUE	1794590102	FPGCLAW	2.1.kCj0KCQjwnIDUBhDrARIsAJDGwStT4eo2ntB2bvFAO3MjoHRus_QkV5Wj6SeIfWDK0YHSMtPFMFIby60aAqPgEALw_wcB$i1786814101
+.tiktok.com	TRUE	/	TRUE	1794590097	FPGCLGS	2.1.k1$i1786814096$u74975810
+.tiktok.com	TRUE	/	FALSE	1792144859	_tt_ticket_crypt_doamin	2
+.tiktok.com	TRUE	/	TRUE	1789406300	reauth_token	1.0.0-KDI2NmYxZmJhMDE1MWYzNTliNmRiYTAzZmI1ZDJiYTY3YmFlMDM3ZDkIrwwQlYiz-O6sp8BqSgVlbWFpbFDZvoLUBljZvoLUBmCAmp4BaARyB3VzZWFzdDU
+.tiktok.com	TRUE	/	TRUE	1789406300	reauth_token_ss	1.0.0-KDI2NmYxZmJhMDE1MWYzNTliNmRiYTAzZmI1ZDJiYTY3YmFlMDM3ZDkIrwwQlYiz-O6sp8BqSgVlbWFpbFDZvoLUBljZvoLUBmCAmp4BaARyB3VzZWFzdDU
+.tiktok.com	TRUE	/	TRUE	1818496573	_hjSessionUser_6487441	eyJpZCI6IjUyMTQ4NTEzLWM5MzctNWY1ZS04NjBlLTQ4MjcxZDhhMTZmZSIsImNyZWF0ZWQiOjE3ODY5NjA1NjQ3MzUsImV4aXN0aW5nIjp0cnVlfQ==
+.tiktok.com	TRUE	/	FALSE	1818754748	store-country-code	pk
+.tiktok.com	TRUE	/	FALSE	1818754748	store-country-code-src	uid
+.tiktok.com	TRUE	/	FALSE	1789552647	passport_auth_status_ads	b8013efe73d2c520b3ab460d739bc11c%2C
+.tiktok.com	TRUE	/	TRUE	1789552647	passport_auth_status_ss_ads	b8013efe73d2c520b3ab460d739bc11c%2C
+.tiktok.com	TRUE	/	FALSE	1818496647	d_ticket_ads	e340c4c78c79608e63eca65c637882b7d3233
+.tiktok.com	TRUE	/	TRUE	1787219847	sso_uid_tt_ads	a9a343bbb6217dab8f3d42e044b75c1f004493d133af86c667a71e629f3de660
+.tiktok.com	TRUE	/	TRUE	1787219847	sso_uid_tt_ss_ads	a9a343bbb6217dab8f3d42e044b75c1f004493d133af86c667a71e629f3de660
+.tiktok.com	TRUE	/	TRUE	1787219847	sso_user_ads	05ba067e1f740efb6032b0b9a380d97e
+.tiktok.com	TRUE	/	TRUE	1787219847	sso_user_ss_ads	05ba067e1f740efb6032b0b9a380d97e
+.tiktok.com	TRUE	/	TRUE	1787219847	sid_ucp_sso_v1_ads	1.0.1-KDc1OTMzZDJlYzkzY2NkOTU1N2Y5OWQ5NjEzMGI2NzM4Y2FjMmRjZDgKHwiViLT47qynwGoQhraL1AYYrwwgDDD5uoLUBjgIQCkQAxoDc2cxIiAwNWJhMDY3ZTFmNzQwZWZiNjAzMmIwYjlhMzgwZDk3ZTJOCiA4VRF9F_c1B0X1LYlDDRrDpebexdhsnba5TSlY1XDPWBIgXDpK-iYr4V8laU4FzeoFzahkbD-D-lD3Xo5Duwvx8gQYAiIGdGlrdG9r
+.tiktok.com	TRUE	/	TRUE	1787219847	ssid_ucp_sso_v1_ads	1.0.1-KDc1OTMzZDJlYzkzY2NkOTU1N2Y5OWQ5NjEzMGI2NzM4Y2FjMmRjZDgKHwiViLT47qynwGoQhraL1AYYrwwgDDD5uoLUBjgIQCkQAxoDc2cxIiAwNWJhMDY3ZTFmNzQwZWZiNjAzMmIwYjlhMzgwZDk3ZTJOCiA4VRF9F_c1B0X1LYlDDRrDpebexdhsnba5TSlY1XDPWBIgXDpK-iYr4V8laU4FzeoFzahkbD-D-lD3Xo5Duwvx8gQYAiIGdGlrdG9r
+.tiktok.com	TRUE	/	TRUE	1818064648	sid_guard_ads	2ef71f89ec20448f0b930e706f37612f%7C1786960647%7C259199%7CThu%2C+20-Aug-2026+09%3A57%3A26+GMT
+.tiktok.com	TRUE	/	TRUE	1787219847	uid_tt_ads	d551282886c1f0a43cbcf22e7e0b48d13835036d86382fc9fe8be8ff8d8ed8f6
+.tiktok.com	TRUE	/	TRUE	1787219847	sid_tt_ads	2ef71f89ec20448f0b930e706f37612f
+.tiktok.com	TRUE	/	TRUE	1787219847	sessionid_ads	2ef71f89ec20448f0b930e706f37612f
+.tiktok.com	TRUE	/	TRUE	1787219847	sid_ucp_v1_ads	1.0.1-KDMwNmU0YjE2YWIzN2E3N2RhZWZhYWI3Yjc2NWM5MmU3MjU5MDAzN2MKGwiViLT47qynwGoQh7aL1AYYrwwgDDgIQClIBBADGgNteTIiIDJlZjcxZjg5ZWMyMDQ0OGYwYjkzMGU3MDZmMzc2MTJmMk4KIM6_s1pAxLQ51YRIfuBwkW6wiJ3mJGUa1w-Zz1oeHMYYEiAX7_KZqcWIWs9Re2sMjinktI83qUgV0wsUO7QKwTj71hgFIgZ0aWt0b2s
+.tiktok.com	TRUE	/	TRUE	1787219847	ssid_ucp_v1_ads	1.0.1-KDMwNmU0YjE2YWIzN2E3N2RhZWZhYWI3Yjc2NWM5MmU3MjU5MDAzN2MKGwiViLT47qynwGoQh7aL1AYYrwwgDDgIQClIBBADGgNteTIiIDJlZjcxZjg5ZWMyMDQ0OGYwYjkzMGU3MDZmMzc2MTJmMk4KIM6_s1pAxLQ51YRIfuBwkW6wiJ3mJGUa1w-Zz1oeHMYYEiAX7_KZqcWIWs9Re2sMjinktI83qUgV0wsUO7QKwTj71hgFIgZ0aWt0b2s
+.tiktok.com	TRUE	/	FALSE	1820656854	ttcsid_C97F14JC77U63IDI7U40	1786960564910::w_UgcyJTDD27DnfUc8-m.2.1786960854916.1
+.tiktok.com	TRUE	/	FALSE	1820656857	ttcsid	1786960564911::Ol-4yDPUEVHTAgI6i20y.2.1786960854916.0::1.17606.8946::291124.46.742.9274::292485.203.8779
+.tiktok.com	TRUE	/	FALSE	1821520858	_ga_HV1FL86553	GS2.1.s1786960563$o2$g1$t1786960857$j31$l0$h1210070217
+.tiktok.com	TRUE	/	FALSE	1821520858	_ga_Y2RSHPPW88	GS2.1.s1786960563$o2$g1$t1786960857$j31$l0$h303495319
+.tiktok.com	TRUE	/	TRUE	1787219847	sessionid_ss_ads	05ba067e1f740efb6032b0b9a380d97e
+.tiktok.com	TRUE	/	TRUE	1787219847	tt_session_tlb_tag_ads	sttt%7C4%7CBboGfh90DvtgMrC5o4DZfv_________5dV8KVn8Gm--DUrCcj5s0NX06Q2x0xEI81EPpXKwQ4t8%3D
+.tiktok.com	TRUE	/	TRUE	1787219847	uid_tt_ss_ads	d551282886c1f0a43cbcf22e7e0b48d13835036d86382fc9fe8be8ff8d8ed8f6
+.tiktok.com	TRUE	/	FALSE	1792145119	tt_ticket_guard_client_data	eyJ0dC10aWNrZXQtZ3VhcmQtdmVyc2lvbiI6MiwidHQtdGlja2V0LWd1YXJkLWl0ZXJhdGlvbi12ZXJzaW9uIjoxLCJ0dC10aWNrZXQtZ3VhcmQtc2NlbmUiOiJ0dDRiX2FkcyIsInR0LXRpY2tldC1ndWFyZC1vcmlnaW4tY3J5cHQiOiJ7XCJlY19wcml2YXRlS2V5XCI6XCItLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS1cXG5NSUdIQWdFQU1CTUdCeXFHU000OUFnRUdDQ3FHU000OUF3RUhCRzB3YXdJQkFRUWdxck9YZjRBRmZ4bnJQN2VIUUxaR2I3Zlp1S0lCUTFhMU9LeFI2eHVjdXpHaFJBTkNBQVJlSmVvMzR5VUM2QnRDT0M5Ym1hckJNSjQ3Smd5Vmt1OERxTXZXelBRR3d3V0RvaW43eUdMZ3BML1V4bG5KdTduU1I5ZG9ISWdVajJTdGV6dHVrQUwxXFxuLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLVwiLFwiZWNfcHVibGljS2V5XCI6XCItLS0tLUJFR0lOIFBVQkxJQyBLRVktLS0tLVxcbk1Ga3dFd1lIS29aSXpqMENBUVlJS29aSXpqMERBUWNEUWdBRVhpWHFOK01sQXVnYlFqZ3ZXNW1xd1RDZU95WU1sWkx2QTZqTDFzejBCc01GZzZJcCs4aGk0S1MvMU1aWnlidTUwa2ZYYUJ5SUZJOWtyWHM3YnBBQzlRPT1cXG4tLS0tLUVORCBQVUJMSUMgS0VZLS0tLS1cIixcImVjX2NzclwiOlwiXCJ9IiwidHQtdGlja2V0LWd1YXJkLXB1YmxpYy1rZXkiOiJCRjRsNmpmakpRTG9HMEk0TDF1WnFzRXduanNtREpXUzd3T295OWJNOUFiREJZT2lLZnZJWXVDa3Y5VEdXY203dWRKSDEyZ2NpQlNQWksxN08yNlFBdlU9IiwidHQtdGlja2V0LWd1YXJkLXdlYi12ZXJzaW9uIjoxfQ%3D%3D
+.tiktok.com	TRUE	/	TRUE	1818498291	tta_attr_id	0.1786962290.7674944230850183188
+.tiktok.com	TRUE	/	FALSE	1789554336	s_aio_client_id	7674944620966510608
+.tiktok.com	TRUE	/	TRUE	1820912961	_ttp	3I2cDGsydcy9KlTikeiE3n3RGrq
+.tiktok.com	TRUE	/	TRUE	0	tt_csrf_token	E1SEu4vU-g2vaBRgNkCwBJPa3SCnsMAgB5OA
+.tiktok.com	TRUE	/	TRUE	1802770730	tt_chain_token	2/NINAHb3qISHcoZtCGoIA==
+.www.tiktok.com	TRUE	/	TRUE	1813138629	delay_guest_mode_vid	5
+.www.tiktok.com	TRUE	/	TRUE	1787823430	perf_feed_cache	{%22expireTimestamp%22:1787821200000%2C%22itemIds%22:[%227668047110511545622%22%2C%227670038779268205846%22%2C%227673907456556649748%22]}
+.tiktok.com	TRUE	/	TRUE	0	s_v_web_id	verify_mt1bu5wr_7rkQkqso_vzS8_4Okl_99C8_JGOSkYJeRt8z
+.tiktok.com	TRUE	/	TRUE	1792402648	multi_sids	7555031233449722898%3A8abab974de2705c5bb0a8134571dad01%7C7206750101955953670%3Aa02e7c45ca71fbb9aa54e46b240a4421
+.tiktok.com	TRUE	/	TRUE	1792402648	cmpl_token	AgQYAPO4-BfkTtK0PWuvbCqdP_DhBZdb1b-FM2ClG5U
+.tiktok.com	TRUE	/	FALSE	1789810648	passport_auth_status	cb6d7d7d4ce21f3becf84278d03f8633%2C487eff5a30f9e7e8f56032b3e818aab8
+.tiktok.com	TRUE	/	TRUE	1789810648	passport_auth_status_ss	cb6d7d7d4ce21f3becf84278d03f8633%2C487eff5a30f9e7e8f56032b3e818aab8
+.tiktok.com	TRUE	/	TRUE	1818322648	sid_guard	a02e7c45ca71fbb9aa54e46b240a4421%7C1787218648%7C15551999%7CTue%2C+16-Feb-2027+09%3A37%3A27+GMT
+.tiktok.com	TRUE	/	TRUE	1802770647	uid_tt	c1058c6a276ab37f6ee85a53390adcc976b5f98691f59f235c456e3182754c36
+.tiktok.com	TRUE	/	TRUE	1802770647	uid_tt_ss	c1058c6a276ab37f6ee85a53390adcc976b5f98691f59f235c456e3182754c36
+.tiktok.com	TRUE	/	TRUE	1802770647	sid_tt	a02e7c45ca71fbb9aa54e46b240a4421
+.tiktok.com	TRUE	/	TRUE	1802770647	sessionid	a02e7c45ca71fbb9aa54e46b240a4421
+.tiktok.com	TRUE	/	TRUE	1802770647	sessionid_ss	a02e7c45ca71fbb9aa54e46b240a4421
+.tiktok.com	TRUE	/	TRUE	1802770647	tt_session_tlb_tag	sttt%7C5%7CoC58Rcpx-7mqVORrJApEIf________-xKqDan1IyxZo8GcBGY_5HRQqriwYa2XputESesxoIF1U%3D
+.tiktok.com	TRUE	/	TRUE	1802770647	sid_ucp_v1	1.0.1-KGVlYWM4ZDU1YzdlODY5YzRhMjk5YzJiMTRiMDJlYzBiMmNhOWFiZGEKIQiGiOGgjqHhgWQQ2JWb1AYYswsgDDCvio6gBjgIQBJIBBADGgNteTIiIGEwMmU3YzQ1Y2E3MWZiYjlhYTU0ZTQ2YjI0MGE0NDIxMk4KICrA7fKolrjS4hOKspDp5nBPonEKetRSO3kEYVP0Kz5-EiBHfhuVC3X__xPorpwyNlPDN0hzv7N-Ep2yBXyl-2_LgxgBIgZ0aWt0b2s
+.tiktok.com	TRUE	/	TRUE	1802770647	ssid_ucp_v1	1.0.1-KGVlYWM4ZDU1YzdlODY5YzRhMjk5YzJiMTRiMDJlYzBiMmNhOWFiZGEKIQiGiOGgjqHhgWQQ2JWb1AYYswsgDDCvio6gBjgIQBJIBBADGgNteTIiIGEwMmU3YzQ1Y2E3MWZiYjlhYTU0ZTQ2YjI0MGE0NDIxMk4KICrA7fKolrjS4hOKspDp5nBPonEKetRSO3kEYVP0Kz5-EiBHfhuVC3X__xPorpwyNlPDN0hzv7N-Ep2yBXyl-2_LgxgBIgZ0aWt0b2s
+.tiktok.com	TRUE	/	FALSE	1818754748	tt-target-idc-sign	AO-cRaQkq3f81GWaRNxuPShxH2LvIk3ARCSK01gLlSH_ONNoDlAIwV38-d6bnrWqjlHLYoRkfAIix_ajO1KRGt-U4TsvaaF_vmWZb9mzZ9uIJ7DMbu7kee8xZkItFKhR82ho06eXeJQtGJqz4iP2rRzpJ0J8lYO9nS-ACJFa7z7i-tuSGdGkSbUfyih8WdhflVGfKyOW_RWW9hBrh4HriUNCzWN21WrEmlmB3voyXIW3FOrBFAvPss3KWpyzvKVoAOBnvb0djDDYxqlEwHh2Q2NlsECU0PIh979HIpk4QYsWAgeHrn7p-4yb6GsNjDz2oztCgXvVqWB1I57rjN-YmJYE67KcoT-5ozfuYQOEPtlxzgPg2AFe9FOINMyXJnWT_3Ef6DEOBexmn7gn87d6_L9VFjpHimcWA46gpWRmYaOGQjwAknnwMRLW60Uo8zDPt0-d2BT_AxkpioQLYra4JMUworYs_79lnt8ws_EltQVcJ24APe7o9vuuuAfqNjHG
+www.tiktok.com	FALSE	/	FALSE	1802770657	g_state	{"i_l":0,"i_ll":1787218657163,"i_b":"2u3L3HOtz1V9BH4w4B1HFeNsMPtzI7+VZPK6jvPiDqk","i_e":{"enable_itp_optimization":24},"i_et":1787218657163}
+www.tiktok.com	FALSE	/	FALSE	1787305115	tt_ticket_guard_has_set_public_key	1
+.www.tiktok.com	TRUE	/	FALSE	0	passport_fe_beating_status	true
+.tiktok.com	TRUE	/	TRUE	1818754734	ttwid	1%7C6yI3xtqum9s2YaIMVeiKQa_PcOvmV1dJjNnHfTXSABo%7C1787218734%7Cadeea12a591be8cdbb91dfb825d087701718fbfcb3fcbe1f692ac0214121af98
+.tiktok.com	TRUE	/	FALSE	1818754748	store-country-sign	MEIEDNkeWDoyDyIzgxsuWgQgKyiVeB-PQvOIk79KHuMjop03spAf1_duou10mk2KpfkEEOe56xcYzrEj6ubMpabj-sQ
+.tiktok.com	TRUE	/	FALSE	1818754763	odin_tt	c14e7741884115190305a627fd5b28b775beac72e999a56ee04ccb600dc3de60fcb2d2c7e155ca7e495900bc92cf26be41f208c7f3f15cecff09b3bd5c8f3de50176a359a3c6b1c98520e337f958c9de
+.tiktok.com	TRUE	/	TRUE	1788082794	msToken	w613n3JEC2qTSWfPC78_TauZECccDSMfiCyl_zea-25DysPqtOgv5BdVNRi9efl5rJ92tieL3YKadOT4exb1I5xqAOZpuTYorxW9QerkDGoVr942fUIHOWylwCVmyyD2ZNoRPmGWVClRxIYDMePwv37H2ydAcjc9LY9eN_N4Yh0=
+www.tiktok.com	FALSE	/	FALSE	1794994793	msToken	tO1R0C84IKtR85vTnbqq77MqG1aVxqsWn34ZJYtDPzzwOQCOHO0RxmpdbXG3W6lm_yAuX71ZYOMAwQclzAPwcJ5fCTzSgCqiJgIUeGjG0lFc1hNKzEgBSEX6UZZWoEUuLTWqMvBBCLuWzwNPV-QUP2Ad1FQVtRLFeHHMAo8XP_Y=
+cat << 'EOF' > bot.py
+import time
+from playwright.sync_api import sync_playwright
+
+print("TikTok Cookies-Loaded Bot active ho raha hai...")
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(headless=True)
+    
+    # Aik naya browser context banate hain
+    context = browser.new_context()
+    
+    # Cookies load karne ka step (agar file mojood hai)
+    try:
+        with open("cookies.txt", "r") as f:
+            lines = f.readlines()
+            
+        cookies = []
+        for line in lines:
+            if line.startswith("#") or not line.strip():
+                continue
+            parts = line.strip().split("\t")
+            if len(parts) >= 7:
+                cookie = {
+                    "name": parts[5],
+                    "value": parts[6],
+                    "domain": parts[0],
+                    "path": parts[2],
+                    "secure": parts[3] == "TRUE",
+                }
+                # Optional expiry field handle karna
+                if parts[4].isdigit():
+                    cookie["expires"] = int(parts[4])
+                cookies.append(cookie)
+                
+        context.add_cookies(cookies)
+        print("Cookies successfully load ho gayi hain!")
+    except Exception as e:
+        print(f"Cookies load karne mein masla aaya: {e}")
+
+    page = context.new_page()
+
+    # Target shopping hashtag page ya video
+    target_url = "https://www.tiktok.com/tag/onlineshopping"
+    print(f"Opening: {target_url}")
+    
+    try:
+        page.goto(target_url, timeout=60000)
+        time.sleep(6)
+        
+        print("Page successfully load ho gaya hai (Logged-in state ke sath)!")
+        
+        # Ab check karte hain ke comment boxes ya interaction elements milte hain ya nahi
+        comment_boxes = page.locator('div[contenteditable="true"]').count()
+        print(f"Milne wale comment boxes ki tadad: {comment_boxes}")
+
+    except Exception as e:
+        print(f"Masla aa gaya hai: {e}")
+
+    browser.close()
+
+print("Session successfully close kar diya gaya hai.")
